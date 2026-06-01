@@ -2,6 +2,8 @@ class Quote {
 
   String text;
   String author;
+  String category;
+  int likes = 0;
 
   //  normal constructor, as we've already seen
 
@@ -20,6 +22,6 @@ class Quote {
   // constructor with named parameters
   // & automatically assigns named arguments to class properties
 
-  Quote({ required this.text, required this.author });
+  Quote({ required this.text, required this.author, required this.category });
 
 }
